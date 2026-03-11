@@ -1,0 +1,61 @@
+📘 Student Management System in C
+
+📝 Description
+The Student Management System is a console-based application written in C that allows users to efficiently manage student records. It is designed as a beginner-friendly project to demonstrate core C programming concepts like structures, file handling, and menu-driven programming.
+
+This system allows users to add, view, and search student information such as student ID, name, and marks. All records are stored in a file, enabling persistent storage even after the program exits. The project simulates a real-world scenario of managing a small database in a simple and organized way.
+
+Key learning outcomes from this project include:
+
+Understanding how structured data can be stored and retrieved
+
+Learning file I/O operations to save and read data
+
+Building a user-friendly menu interface
+
+Practicing error handling and input validation
+
+This project is ideal for beginners who want to build practical C programs, and it can be extended further to include features like updating and deleting records, sorting students by marks, or even integrating a GUI in the future.
+🎯 Features
+
+Add student records (ID, Name, Marks)
+
+View all stored student records
+
+Search for a student by ID
+
+Menu-driven interface for easy navigation
+
+🛠 Technologies Used
+
+C Programming Language
+
+File Handling (reading/writing student data)
+
+Structures (for storing student info)
+
+GCC Compiler
+
+🚀 How to Run the Project
+
+Clone the repository:
+
+git clone https://github.com/yourusername/student-management-system.git
+
+Navigate to the project folder:
+
+cd student-management-system
+
+Compile the program:
+
+gcc main.c -o student
+
+Run the program:
+
+./student
+📂 Project Structure
+Student-Management-System/
+│
+├── main.c           # Main C program
+├── students.txt     # File to store student records
+└── README.md        # Project documentation
